@@ -12,8 +12,8 @@ WHERE n.name = 'Chaenz_Abella'
 LIMIT 10
 ```
 
-Expansion list
----
+### Expansion list
+
 |ID|Name|Year|Level|
 |---|---|---|---|
 |0|[[Classic]]|1999|50|
@@ -42,3 +42,13 @@ Expansion list
 |23|[[Empires of Kunark]]|2016|105|
 |24|[[Ring of Scale]]|2017|110|
 |25|[[The Burning Lands]]|2018|110|
+
+### Halloween
+
+### Frostfell
+
+|12|1st|2006
+|12|1st|2006
+|12|1st|2006
+|12|1st|2006
+### Anniversary
