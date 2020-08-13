@@ -3,15 +3,6 @@ Welcome to the peq-expansions wiki!
 References
 - [FV Project Word Doc](https://docs.google.com/spreadsheets/d/1RaFAVJQY6bo1rRnMeS36npikuO6RtZJfI6SBrqepvgQ/edit?usp=sharing)
 
-query reference for min_expansion lookup
-```sql
-SELECT s2.spawngroupid, s2.min_expansion, se.chance, n.id, n.name, 
-CONCAT('UPDATE spawn2 SET min_expansion = ', s2.min_expansion, ' WHERE spawngroupid = ', s2.spawngroupid, ' -- ', n.name, ' ', se.chance, '% chance') spawn2
-FROM spawn2 s2 INNER JOIN spawnentry se ON s2.spawngroupid = se.spawngroupid INNER JOIN npc_types n ON n.id = se.npcid
-WHERE n.name = 'Chaenz_Abella'
-LIMIT 10
-```
-
 ### Expansion list
 
 |ID|Name|Year|Level|
